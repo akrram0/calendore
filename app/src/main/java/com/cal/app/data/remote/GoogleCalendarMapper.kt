@@ -3,6 +3,7 @@ package com.cal.app.data.remote
 import com.cal.app.data.local.Attendee
 import com.cal.app.data.local.CalendarEntity
 import com.cal.app.data.local.EventEntity
+import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import java.time.Instant
 import java.time.LocalDate

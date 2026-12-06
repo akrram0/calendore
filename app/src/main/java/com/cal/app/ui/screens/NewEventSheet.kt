@@ -128,7 +128,7 @@ fun NewEventSheet(
         mutableStateOf(RepeatPreset.fromRrule(existingEvent?.rrule.orEmpty()))
     }
     var alertMinutes by remember {
-        mutableStateOf(existingEvent?.alertMinutesBefore ?: 15)
+        mutableStateOf<Int?>(if (existingEvent != null) existingEvent.alertMinutesBefore else 15)
     }
     var location by remember { mutableStateOf(existingEvent?.location ?: "") }
     var meetingUrl by remember { mutableStateOf(existingEvent?.meetingUrl ?: "") }

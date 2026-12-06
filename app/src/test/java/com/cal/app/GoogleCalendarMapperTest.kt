@@ -5,6 +5,7 @@ import com.cal.app.data.remote.GoogleCalendarApi
 import com.cal.app.data.remote.GoogleCalendarMapper
 import com.cal.app.data.remote.GoogleCalendarMapper.toEntity
 import com.cal.app.data.remote.GoogleCalendarMapper.toWriteRequest
+import kotlinx.serialization.decodeFromString
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
